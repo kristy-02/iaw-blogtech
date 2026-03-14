@@ -1,0 +1,160 @@
+/*Estrategia mobile first!!!*/
+body{
+	background-image: url(../static/imagenes/fondo.jpg);
+	/*No pongo el "no-repeat" porque sino no se quedaria ese fondo, y se quedaria la imagen solo una vez*/
+	margin: 10px 20px;
+	font-family: consolas;
+	color: #0fff26; /*Color para todo el texto que se encuentre en el body*/
+}
+main{
+	margin-bottom: 50px; /*este margen es para dar el espacio con el footer y que se vea la imagnen del fondo*/
+	background-position: center;
+}
+footer{
+	background-position: center;
+	margin:-20px;
+	background-color: #0fff26;
+	padding: 30px;
+	border-top: solid 5px black;
+}
+header h1{
+	background-image: url(../static/imagenes/logoVerde.png);
+	background-repeat: no-repeat;
+	background-position: left;
+	font-size: 40px;
+	text-indent: 40px;
+	letter-spacing: -3px;
+	padding: 10px;
+	margin-top: -20px;
+}
+nav{
+	margin-left: 30px;
+	margin-top: -35px;
+	font-size: 20px;
+}
+header a{
+	color: #0fff26;/*le cambio el color a los enlaces porque sino serían azules*/
+}
+section h1{
+	font-size: 33px;
+	text-align: center;
+	margin-top: 40px;
+	word-spacing: 15px;
+	letter-spacing: 5px;
+	text-shadow: black 3px 2px;
+}
+table{
+	margin: -20px auto; /*le quito margen de arriba y abajo para llevarlo hacia arriba, y de izquierda y derecha lo dejo en automático*/
+	background-position: center;
+}
+img{
+	border: solid 7px;
+	background-position: center;
+	max-width: 80%;
+	height: auto;
+}
+h2{
+	font-size: 28px;
+	text-align: center;
+	word-spacing: 15px;
+	letter-spacing: 6px;
+	text-shadow: black 3px 2px;
+}
+form{
+	margin-top: -10px;
+	background-color: white;
+	color: black;
+	padding: 20px;
+	border: solid 5px black;
+}
+legend{
+	font-size: 35px;
+	font-weight: bold;
+}
+label{
+	font-weight: bold;
+}
+#botondeenviar{
+background-color: green;
+color: white;
+padding: 10px 30px;
+border: none;
+border-radius: 8px;/*para que se hagan redondos los bordes*/
+}
+footer p{
+	color: black;
+}
+footer a{
+	color: black;
+	font-weight: bold;
+}
+
+/*Reglas tablet*/
+@media screen and (min-width:768px){
+	body{
+		color: #ffff13;
+	}
+	footer{
+		background-color: #ffff13;
+	}
+	header h1{
+	background-image: url(../static/imagenes/logoAmarillo.png);
+	font-size: 50px;
+	text-indent: 50px;
+	}
+	nav{
+	margin-top: -40px;
+	margin-left: 40px;
+	}
+	header a{
+		color: #ffff13;
+	}
+	section h1{
+		font-size: 40px;
+		text-shadow: black 4px 3px;
+		letter-spacing: 10px;
+	}
+	table{
+	margin: -25px auto;
+	background-position: center;
+	}
+	h2{
+		font-size: 40px;
+		letter-spacing: 10px;
+	}
+	form{
+		margin-top: -20px;
+	}
+}
+
+/*Reglas escritorio*/
+@media screen and (min-width:992px){
+	body{
+		color: white;
+	}
+	footer{
+		background-color: white;
+	}
+	header h1{
+	background-image: url(../static/imagenes/logoBlanco.png);
+	background-position: left;
+	text-indent: 60px;
+	font-size: 60px;
+	}
+	nav{
+	margin-top: -45px;
+	margin-left: 50px;
+	}
+	header a{
+		color: white;
+	}
+	img{
+	background-position: center;
+	width: 400px;
+	max-width: 85%;
+	height: auto;
+	}
+	h2{
+		margin-top: 50px;
+	}
+}
